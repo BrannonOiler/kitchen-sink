@@ -1,0 +1,22 @@
+{
+  "name": "kitchen-sink",
+  "version": "1.0.0",
+  "description": "A kitchen sink demo app for JS libraries/frameworks and NPM packages",
+  "main": "server.ts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:all": "(cd react && npx expo export -p web)",
+    "start": "yarn build:all && npx ts-node ./server.ts",
+    "install": "find . -type d -name node_modules -prune -o -name package.json ! -path './package.json' -execdir yarn \\;"
+  },
+  "dependencies": {
+    "express": "5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "prettier": "3.8.1",
+    "ts-node": "10.9.2",
+    "typescript": "5.9.3"
+  }
+}
