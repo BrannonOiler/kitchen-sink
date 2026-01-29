@@ -21,7 +21,7 @@ This repository contains demos of commonly used packages across multiple librari
    ```
 2. Run the development server:
    ```bash
-   yarn dev
+   yarn start
    ```
 
-<i>If you want to try a specific library/framework, run `yarn start:<library-name>` (e.g., `yarn start:react`).</i>
+<i>(NOT YET) If you want to try a specific library/framework, run `yarn start:<library-name>` (e.g., `yarn start:react`).</i>
