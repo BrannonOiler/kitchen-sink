@@ -6,15 +6,12 @@ This repository contains demos of commonly used packages across multiple librari
 
 ## Libraries/Frameworks
 
-- Library 1
-- Library 2
-- Library 3
+- Vanilla HTML5
+- React
 
 ## Packages
 
-- Package 1
-- Package 2
-- Package 3
+- <i>None yet!</i>
 
 ## Usage
 
